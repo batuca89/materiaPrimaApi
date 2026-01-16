@@ -1,0 +1,449 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Materia_prima",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/analisis": {
+      "get": {
+        "tags": [
+          "Analisis"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Analisis"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateRegistroAnalisisDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateRegistroAnalisisDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateRegistroAnalisisDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/analisis/{cod_analisis}": {
+      "put": {
+        "tags": [
+          "Analisis"
+        ],
+        "parameters": [
+          {
+            "name": "cod_analisis",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateAnalisisDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateAnalisisDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateAnalisisDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/PuntoMuestreo": {
+      "post": {
+        "tags": [
+          "PuntoMuestreo"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreatePuntoMuestreoDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreatePuntoMuestreoDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreatePuntoMuestreoDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "PuntoMuestreo"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CreatePuntoMuestreoDto": {
+        "type": "object",
+        "properties": {
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "usuario_carga": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CreateRegistroAnalisisDto": {
+        "type": "object",
+        "properties": {
+          "fecha": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "cod_proveedor": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "cod_finca": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "cod_variedad": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "usuario": {
+            "type": "string",
+            "nullable": true
+          },
+          "clasificacion": {
+            "type": "string",
+            "nullable": true
+          },
+          "hora_muestro": {
+            "type": "string",
+            "nullable": true
+          },
+          "cod_punto_muestreo": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dt_toneledas": {
+            "type": "number",
+            "format": "double"
+          },
+          "dt_ticket": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "s_peso_muestra": {
+            "type": "number",
+            "format": "double"
+          },
+          "s_normalidad_br": {
+            "type": "number",
+            "format": "double"
+          },
+          "s_ml_gastados": {
+            "type": "number",
+            "format": "double"
+          },
+          "j_cantidad_limones": {
+            "type": "number",
+            "format": "double"
+          },
+          "j_normalidad_naoh": {
+            "type": "number",
+            "format": "double"
+          },
+          "j_bx": {
+            "type": "number",
+            "format": "double"
+          },
+          "j_peso_muestra": {
+            "type": "number",
+            "format": "double"
+          },
+          "j_vol_gastado": {
+            "type": "number",
+            "format": "double"
+          },
+          "rj_peso_fruta": {
+            "type": "number",
+            "format": "double"
+          },
+          "rj_peso_jugo_pulpa": {
+            "type": "number",
+            "format": "double"
+          },
+          "rj_peso_jugo_filtrado": {
+            "type": "number",
+            "format": "double"
+          },
+          "t_cantidad_limones_total": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "t_cantidad_limones_chico": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "t_cantidad_limones_mediano": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "t_cantidad_limones_grande": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "c_cantidad_limones_manchado": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "c_cantidad_limones_blando": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "c_cantidad_limones_podrido": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "c_cantidad_limones_anomalo": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "c_cantidad_limones_ok": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "c_promedio_espesor_cascara": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "c_color": {
+            "type": "string",
+            "nullable": true
+          },
+          "c_silo": {
+            "type": "string",
+            "nullable": true
+          },
+          "is_molida_dia": {
+            "type": "boolean"
+          },
+          "c_observaciones": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UpdateAnalisisDto": {
+        "type": "object",
+        "properties": {
+          "fecha": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "cod_proveedor": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "cod_finca": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "cod_variedad": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "usuario": {
+            "type": "string",
+            "nullable": true
+          },
+          "clasificacion": {
+            "type": "string",
+            "nullable": true
+          },
+          "hora_muestro": {
+            "type": "string",
+            "nullable": true
+          },
+          "cod_punto_muestreo": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dt_toneledas": {
+            "type": "number",
+            "format": "double"
+          },
+          "dt_ticket": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "s_peso_muestra": {
+            "type": "number",
+            "format": "double"
+          },
+          "s_normalidad_br": {
+            "type": "number",
+            "format": "double"
+          },
+          "s_ml_gastados": {
+            "type": "number",
+            "format": "double"
+          },
+          "j_cantidad_limones": {
+            "type": "number",
+            "format": "double"
+          },
+          "j_normalidad_naoh": {
+            "type": "number",
+            "format": "double"
+          },
+          "j_bx": {
+            "type": "number",
+            "format": "double"
+          },
+          "j_peso_muestra": {
+            "type": "number",
+            "format": "double"
+          },
+          "j_vol_gastado": {
+            "type": "number",
+            "format": "double"
+          },
+          "rj_peso_fruta": {
+            "type": "number",
+            "format": "double"
+          },
+          "rj_peso_jugo_pulpa": {
+            "type": "number",
+            "format": "double"
+          },
+          "rj_peso_jugo_filtrado": {
+            "type": "number",
+            "format": "double"
+          },
+          "t_cantidad_limones_total": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "t_cantidad_limones_chico": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "t_cantidad_limones_mediano": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "t_cantidad_limones_grande": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "c_cantidad_limones_manchado": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "c_cantidad_limones_blando": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "c_cantidad_limones_podrido": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "c_cantidad_limones_anomalo": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "c_cantidad_limones_ok": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "c_promedio_espesor_cascara": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "c_color": {
+            "type": "string",
+            "nullable": true
+          },
+          "c_silo": {
+            "type": "string",
+            "nullable": true
+          },
+          "is_molida_dia": {
+            "type": "boolean"
+          },
+          "c_observaciones": {
+            "type": "string",
+            "nullable": true
+          },
+          "cod_analisis": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "activo": {
+            "type": "boolean",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

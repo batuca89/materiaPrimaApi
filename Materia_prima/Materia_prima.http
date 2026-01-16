@@ -1,0 +1,6 @@
+@Materia_prima_HostAddress = http://localhost:5150
+
+GET {{Materia_prima_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

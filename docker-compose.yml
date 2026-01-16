@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  sqlserver_db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sqlserver_db
+    ports:
+      - "1433:1433"
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=Kalle9deJulio!
+    networks:
+      - materia_network
+
+  materia_api:
+    image: materia_prima_api
+    build:
+      context: .
+      dockerfile: Materia_prima/Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=Server=sqlserver_db;Database=MateriaPrimaDb;User Id=sa;Password=Kalle9deJulio!;TrustServerCertificate=True;
+    depends_on:
+      - sqlserver_db
+    networks:
+      - materia_network
+
+networks:
+  materia_network:
+    driver: bridge

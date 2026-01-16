@@ -1,0 +1,724 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D56C2E5C-E594-47F6-9631-C735541F8C01}|Application\\Application.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D56C2E5C-E594-47F6-9631-C735541F8C01}|Application\\Application.csproj|solutionrelative:application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7796E939-9765-4F9F-85E6-C0FB8782C29E}|MateriaPrimaPruebas\\MateriaPrimaPruebas.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\materiaprimapruebas\\domain\\exceptionstest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7796E939-9765-4F9F-85E6-C0FB8782C29E}|MateriaPrimaPruebas\\MateriaPrimaPruebas.csproj|solutionrelative:materiaprimapruebas\\domain\\exceptionstest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7796E939-9765-4F9F-85E6-C0FB8782C29E}|MateriaPrimaPruebas\\MateriaPrimaPruebas.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\materiaprimapruebas\\materiaprimapruebas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7796E939-9765-4F9F-85E6-C0FB8782C29E}|MateriaPrimaPruebas\\MateriaPrimaPruebas.csproj|solutionrelative:materiaprimapruebas\\materiaprimapruebas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\domain\\exceptions\\nombreduplicadoexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|solutionrelative:domain\\exceptions\\nombreduplicadoexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\domain\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|solutionrelative:domain\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4F7A048-BD9B-41FD-8422-AF793111AA58}|Materia_prima\\Materia_prima.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\materia_prima\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4F7A048-BD9B-41FD-8422-AF793111AA58}|Materia_prima\\Materia_prima.csproj|solutionrelative:materia_prima\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\infrastructure\\persistence\\configuration\\configregistroanalisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistence\\configuration\\configregistroanalisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4F7A048-BD9B-41FD-8422-AF793111AA58}|Materia_prima\\Materia_prima.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\materia_prima\\configuration\\configregistroanalisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4F7A048-BD9B-41FD-8422-AF793111AA58}|Materia_prima\\Materia_prima.csproj|solutionrelative:materia_prima\\configuration\\configregistroanalisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\infrastructure\\migrations\\20260114184535_sepusofechadecargapordecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\20260114184535_sepusofechadecargapordecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D56C2E5C-E594-47F6-9631-C735541F8C01}|Application\\Application.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\application\\dtos\\updateanalisisdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D56C2E5C-E594-47F6-9631-C735541F8C01}|Application\\Application.csproj|solutionrelative:application\\dtos\\updateanalisisdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D56C2E5C-E594-47F6-9631-C735541F8C01}|Application\\Application.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\application\\validators\\baseanalisisvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D56C2E5C-E594-47F6-9631-C735541F8C01}|Application\\Application.csproj|solutionrelative:application\\validators\\baseanalisisvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\domain\\entities\\analisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\analisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\domain\\entities\\puntomuestro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\puntomuestro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D56C2E5C-E594-47F6-9631-C735541F8C01}|Application\\Application.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\application\\dtos\\createregistroanalisisdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D56C2E5C-E594-47F6-9631-C735541F8C01}|Application\\Application.csproj|solutionrelative:application\\dtos\\createregistroanalisisdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D56C2E5C-E594-47F6-9631-C735541F8C01}|Application\\Application.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\application\\dtos\\createpuntomuestreodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D56C2E5C-E594-47F6-9631-C735541F8C01}|Application\\Application.csproj|solutionrelative:application\\dtos\\createpuntomuestreodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D56C2E5C-E594-47F6-9631-C735541F8C01}|Application\\Application.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\application\\services\\analisisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D56C2E5C-E594-47F6-9631-C735541F8C01}|Application\\Application.csproj|solutionrelative:application\\services\\analisisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4F7A048-BD9B-41FD-8422-AF793111AA58}|Materia_prima\\Materia_prima.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\materia_prima\\controllers\\analisiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4F7A048-BD9B-41FD-8422-AF793111AA58}|Materia_prima\\Materia_prima.csproj|solutionrelative:materia_prima\\controllers\\analisiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4F7A048-BD9B-41FD-8422-AF793111AA58}|Materia_prima\\Materia_prima.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\materia_prima\\controllers\\puntomuestreocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4F7A048-BD9B-41FD-8422-AF793111AA58}|Materia_prima\\Materia_prima.csproj|solutionrelative:materia_prima\\controllers\\puntomuestreocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\domain\\interfaces\\irepositoryanalisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\irepositoryanalisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\infrastructure\\repositories\\repositorygeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\repositorygeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\infrastructure\\repositories\\repositorypuntomuestreo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\repositorypuntomuestreo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\domain\\interfaces\\irepositorygeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\irepositorygeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\domain\\interfaces\\irepositorypuntomuestreo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\irepositorypuntomuestreo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\domain\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E719C4AD-8932-43B3-8BB3-DDAE6D4961EE}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D56C2E5C-E594-47F6-9631-C735541F8C01}|Application\\Application.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\application\\services\\puntomuestreoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D56C2E5C-E594-47F6-9631-C735541F8C01}|Application\\Application.csproj|solutionrelative:application\\services\\puntomuestreoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\infrastructure\\persistence\\configuration\\configpuntomuestro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistence\\configuration\\configpuntomuestro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\infrastructure\\migrations\\20260115145619_cambiodenombresenanalisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\20260115145619_cambiodenombresenanalisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\infrastructure\\migrations\\20260114191642_cambiostringlahora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\20260114191642_cambiostringlahora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\infrastructure\\repositories\\repositoryanalisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\repositoryanalisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|Elementos de la soluci\u00F3n{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|Elementos de la soluci\u00F3n{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|Elementos de la soluci\u00F3n{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|Elementos de la soluci\u00F3n{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\infrastructure\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\infrastructure\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D56C2E5C-E594-47F6-9631-C735541F8C01}|Application\\Application.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\application\\mappings\\mapsterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D56C2E5C-E594-47F6-9631-C735541F8C01}|Application\\Application.csproj|solutionrelative:application\\mappings\\mapsterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4F7A048-BD9B-41FD-8422-AF793111AA58}|Materia_prima\\Materia_prima.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\materia_prima\\materia_prima.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C4F7A048-BD9B-41FD-8422-AF793111AA58}|Materia_prima\\Materia_prima.csproj|solutionrelative:materia_prima\\materia_prima.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\infrastructure\\persistence\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistence\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4F7A048-BD9B-41FD-8422-AF793111AA58}|Materia_prima\\Materia_prima.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\materia_prima\\middleware\\globalexceptionhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4F7A048-BD9B-41FD-8422-AF793111AA58}|Materia_prima\\Materia_prima.csproj|solutionrelative:materia_prima\\middleware\\globalexceptionhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|c:\\users\\matias.salas\\source\\repos\\materiaprimaapp\\infrastructure\\migrations\\20260114141535_tablasfinalesconrelaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A35B7A-97E8-4F78-85AE-4F57CD405F1F}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\20260114141535_tablasfinalesconrelaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Application",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "Application\\Application.csproj",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Application\\Application.csproj",
+              "RelativeToolTip": "Application\\Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-16T17:38:23.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MateriaPrimaPruebas",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\MateriaPrimaPruebas\\MateriaPrimaPruebas.csproj",
+              "RelativeDocumentMoniker": "MateriaPrimaPruebas\\MateriaPrimaPruebas.csproj",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\MateriaPrimaPruebas\\MateriaPrimaPruebas.csproj",
+              "RelativeToolTip": "MateriaPrimaPruebas\\MateriaPrimaPruebas.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-16T13:54:37.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExceptionsTest.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\MateriaPrimaPruebas\\Domain\\ExceptionsTest.cs",
+              "RelativeDocumentMoniker": "MateriaPrimaPruebas\\Domain\\ExceptionsTest.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\MateriaPrimaPruebas\\Domain\\ExceptionsTest.cs",
+              "RelativeToolTip": "MateriaPrimaPruebas\\Domain\\ExceptionsTest.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAA0wAEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T13:55:08.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Materia_prima\\Program.cs",
+              "RelativeDocumentMoniker": "Materia_prima\\Program.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Materia_prima\\Program.cs",
+              "RelativeToolTip": "Materia_prima\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T18:36:12.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ConfigRegistroAnalisis.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Persistence\\Configuration\\ConfigRegistroAnalisis.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\Configuration\\ConfigRegistroAnalisis.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Persistence\\Configuration\\ConfigRegistroAnalisis.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\Configuration\\ConfigRegistroAnalisis.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T17:03:18.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ConfigRegistroAnalisis.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Materia_prima\\Configuration\\ConfigRegistroAnalisis.cs",
+              "RelativeDocumentMoniker": "Materia_prima\\Configuration\\ConfigRegistroAnalisis.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Materia_prima\\Configuration\\ConfigRegistroAnalisis.cs",
+              "RelativeToolTip": "Materia_prima\\Configuration\\ConfigRegistroAnalisis.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwDEAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T15:03:02.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NombreDuplicadoException.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Exceptions\\NombreDuplicadoException.cs",
+              "RelativeDocumentMoniker": "Domain\\Exceptions\\NombreDuplicadoException.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Exceptions\\NombreDuplicadoException.cs",
+              "RelativeToolTip": "Domain\\Exceptions\\NombreDuplicadoException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T00:38:08.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "Domain\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "Domain\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T00:25:36.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260114184535_sepusofechadecargapordecto.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Migrations\\20260114184535_sepusofechadecargapordecto.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20260114184535_sepusofechadecargapordecto.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Migrations\\20260114184535_sepusofechadecargapordecto.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20260114184535_sepusofechadecargapordecto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:58:27.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UpdateAnalisisDto.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Application\\Dtos\\UpdateAnalisisDto.cs",
+              "RelativeDocumentMoniker": "Application\\Dtos\\UpdateAnalisisDto.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Application\\Dtos\\UpdateAnalisisDto.cs",
+              "RelativeToolTip": "Application\\Dtos\\UpdateAnalisisDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T01:38:05.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BaseAnalisisValidator.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Application\\Validators\\BaseAnalisisValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Validators\\BaseAnalisisValidator.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Application\\Validators\\BaseAnalisisValidator.cs",
+              "RelativeToolTip": "Application\\Validators\\BaseAnalisisValidator.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwB0AAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T11:52:17.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-14T00:25:02.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Analisis.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Entities\\Analisis.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Analisis.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Entities\\Analisis.cs",
+              "RelativeToolTip": "Domain\\Entities\\Analisis.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA0wDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T17:03:14.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PuntoMuestro.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Entities\\PuntoMuestro.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\PuntoMuestro.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Entities\\PuntoMuestro.cs",
+              "RelativeToolTip": "Domain\\Entities\\PuntoMuestro.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T00:20:53.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateRegistroAnalisisDto.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Application\\Dtos\\CreateRegistroAnalisisDto.cs",
+              "RelativeDocumentMoniker": "Application\\Dtos\\CreateRegistroAnalisisDto.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Application\\Dtos\\CreateRegistroAnalisisDto.cs",
+              "RelativeToolTip": "Application\\Dtos\\CreateRegistroAnalisisDto.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA2wCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T17:03:48.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreatePuntoMuestreoDto.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Application\\Dtos\\CreatePuntoMuestreoDto.cs",
+              "RelativeDocumentMoniker": "Application\\Dtos\\CreatePuntoMuestreoDto.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Application\\Dtos\\CreatePuntoMuestreoDto.cs",
+              "RelativeToolTip": "Application\\Dtos\\CreatePuntoMuestreoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T17:03:51.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AnalisisService.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Application\\Services\\AnalisisService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\AnalisisService.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Application\\Services\\AnalisisService.cs",
+              "RelativeToolTip": "Application\\Services\\AnalisisService.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAjwEcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T14:23:21.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AnalisisController.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Materia_prima\\Controllers\\AnalisisController.cs",
+              "RelativeDocumentMoniker": "Materia_prima\\Controllers\\AnalisisController.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Materia_prima\\Controllers\\AnalisisController.cs",
+              "RelativeToolTip": "Materia_prima\\Controllers\\AnalisisController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA4wB8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T14:35:11.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PuntoMuestreoController.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Materia_prima\\Controllers\\PuntoMuestreoController.cs",
+              "RelativeDocumentMoniker": "Materia_prima\\Controllers\\PuntoMuestreoController.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Materia_prima\\Controllers\\PuntoMuestreoController.cs",
+              "RelativeToolTip": "Materia_prima\\Controllers\\PuntoMuestreoController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T17:06:11.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RepositoryGeneric.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Repositories\\RepositoryGeneric.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\RepositoryGeneric.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Repositories\\RepositoryGeneric.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\RepositoryGeneric.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T18:57:16.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RepositoryPuntoMuestreo.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Repositories\\RepositoryPuntoMuestreo.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\RepositoryPuntoMuestreo.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Repositories\\RepositoryPuntoMuestreo.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\RepositoryPuntoMuestreo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T17:44:16.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IRepositoryAnalisis.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Interfaces\\IRepositoryAnalisis.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IRepositoryAnalisis.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Interfaces\\IRepositoryAnalisis.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IRepositoryAnalisis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T18:34:55.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IRepositoryGeneric.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Interfaces\\IRepositoryGeneric.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IRepositoryGeneric.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Interfaces\\IRepositoryGeneric.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IRepositoryGeneric.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T18:58:54.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IRepositoryPuntoMuestreo.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Interfaces\\IRepositoryPuntoMuestreo.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IRepositoryPuntoMuestreo.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Interfaces\\IRepositoryPuntoMuestreo.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IRepositoryPuntoMuestreo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T17:27:44.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Domain\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T17:43:13.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PuntoMuestreoService.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Application\\Services\\PuntoMuestreoService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\PuntoMuestreoService.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Application\\Services\\PuntoMuestreoService.cs",
+              "RelativeToolTip": "Application\\Services\\PuntoMuestreoService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwBcAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T17:03:55.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ConfigPuntoMuestro.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Persistence\\Configuration\\ConfigPuntoMuestro.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\Configuration\\ConfigPuntoMuestro.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Persistence\\Configuration\\ConfigPuntoMuestro.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\Configuration\\ConfigPuntoMuestro.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T01:50:48.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20260115145619_cambiodenombresenanalisis.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Migrations\\20260115145619_cambiodenombresenanalisis.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20260115145619_cambiodenombresenanalisis.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Migrations\\20260115145619_cambiodenombresenanalisis.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20260115145619_cambiodenombresenanalisis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:58:22.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20260114191642_cambiostringlahora.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Migrations\\20260114191642_cambiostringlahora.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20260114191642_cambiostringlahora.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Migrations\\20260114191642_cambiostringlahora.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20260114191642_cambiostringlahora.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T14:58:29.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RepositoryAnalisis.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Repositories\\RepositoryAnalisis.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\RepositoryAnalisis.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Repositories\\RepositoryAnalisis.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\RepositoryAnalisis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T18:33:31.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Infrastructure",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Infrastructure.csproj",
+              "RelativeToolTip": "Infrastructure\\Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-15T11:00:44.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAACMAAAAAAAAAAAAYwDEAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-01-14T14:33:28.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-01-15T01:12:56.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T18:27:20.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "MapsterConfig.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Application\\Mappings\\MapsterConfig.cs",
+              "RelativeDocumentMoniker": "Application\\Mappings\\MapsterConfig.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Application\\Mappings\\MapsterConfig.cs",
+              "RelativeToolTip": "Application\\Mappings\\MapsterConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T13:37:10.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T17:42:44.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20260114141535_TablasFinalesConRelaciones.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Migrations\\20260114141535_TablasFinalesConRelaciones.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20260114141535_TablasFinalesConRelaciones.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Migrations\\20260114141535_TablasFinalesConRelaciones.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20260114141535_TablasFinalesConRelaciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T14:15:35.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Materia_prima.csproj",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Materia_prima\\Materia_prima.csproj",
+              "RelativeDocumentMoniker": "Materia_prima\\Materia_prima.csproj",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Materia_prima\\Materia_prima.csproj",
+              "RelativeToolTip": "Materia_prima\\Materia_prima.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-14T00:28:06.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Persistence\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Infrastructure\\Persistence\\UnitOfWork.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T17:14:34.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GlobalExceptionHandlerMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Materia_prima\\Middleware\\GlobalExceptionHandlerMiddleware.cs",
+              "RelativeDocumentMoniker": "Materia_prima\\Middleware\\GlobalExceptionHandlerMiddleware.cs",
+              "ToolTip": "C:\\Users\\matias.salas\\source\\repos\\MateriaPrimaApp\\Materia_prima\\Middleware\\GlobalExceptionHandlerMiddleware.cs",
+              "RelativeToolTip": "Materia_prima\\Middleware\\GlobalExceptionHandlerMiddleware.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwBQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T00:28:12.601Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

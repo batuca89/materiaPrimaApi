@@ -1,0 +1,75 @@
+[
+  {
+    "ContainingType": "Materia_prima.Controllers.AnalisisController",
+    "Method": "GetAllAnalisis",
+    "RelativePath": "api/analisis",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Materia_prima.Controllers.AnalisisController",
+    "Method": "CreateAnalisis",
+    "RelativePath": "api/analisis",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.CreateRegistroAnalisisDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Materia_prima.Controllers.AnalisisController",
+    "Method": "UpdateAnalisis",
+    "RelativePath": "api/analisis/{cod_analisis}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cod_analisis",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.UpdateAnalisisDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Materia_prima.Controllers.PuntoMuestreoController",
+    "Method": "Crear",
+    "RelativePath": "api/PuntoMuestreo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.CreatePuntoMuestreoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Materia_prima.Controllers.PuntoMuestreoController",
+    "Method": "Listar",
+    "RelativePath": "api/PuntoMuestreo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
